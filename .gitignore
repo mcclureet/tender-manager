@@ -1,0 +1,7 @@
+node_modules/
+server/uploads/
+.DS_Store
+client/build/
+.env
+server/.env
+server/tenders.db

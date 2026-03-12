@@ -1,0 +1,156 @@
+.dashboard-container {
+  padding: 0;
+}
+
+.dashboard-container h1 {
+  color: #003057;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+  border-bottom: 3px solid #E94E1B;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.dashboard-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.no-data {
+  text-align: center;
+  padding: 3rem;
+  background: #f8f9fa;
+  border-radius: 4px;
+  color: #666;
+  border: 1px solid #e0e0e0;
+}
+
+.tender-table-container {
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+  border: 1px solid #e0e0e0;
+}
+
+.tender-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tender-table thead {
+  background: #003057;
+  color: white;
+}
+
+.tender-table th {
+  padding: 1.2rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+.tender-table td {
+  padding: 1.2rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.tender-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.tender-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.status-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-uploaded {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-processing {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.status-analyzed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-error {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.form-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.form-badge.completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.form-badge.pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.btn-view {
+  background: #E94E1B;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(233, 78, 27, 0.2);
+}
+
+.btn-view:hover:not(:disabled) {
+  background: #d4431a;
+  box-shadow: 0 4px 8px rgba(233, 78, 27, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-view:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+@media (max-width: 768px) {
+  .tender-table-container {
+    overflow-x: scroll;
+  }
+  
+  .tender-table {
+    min-width: 800px;
+  }
+  
+  .dashboard-container {
+    padding: 1rem;
+  }
+}

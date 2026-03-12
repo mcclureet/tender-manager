@@ -1,0 +1,45 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-container {
+  display: flex;
+  flex: 1;
+  background: #f8f9fa;
+}
+
+.content {
+  flex: 1;
+  padding: 2.5rem;
+  background: white;
+  margin: 1.5rem;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.content h1 {
+  color: #003057;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+  border-bottom: 3px solid #E94E1B;
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.upload-success {
+  background: #e8f5e9;
+  border-left: 4px solid #4caf50;
+  color: #2e7d32;
+  padding: 1.2rem;
+  border-radius: 4px;
+  margin: 1.5rem 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.upload-success p {
+  margin: 0.4rem 0;
+  font-size: 0.95rem;
+}
